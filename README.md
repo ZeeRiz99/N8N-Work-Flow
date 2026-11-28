@@ -1,4 +1,4 @@
-# Replyline
+# Replyline (N8N Work Flow)
 
 [![CI](https://github.com/ZeeRiz99/N8N-Work-Flow/actions/workflows/ci.yml/badge.svg)](https://github.com/ZeeRiz99/N8N-Work-Flow/actions/workflows/ci.yml)
 
